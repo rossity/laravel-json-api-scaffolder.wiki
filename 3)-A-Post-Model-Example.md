@@ -1,3 +1,5 @@
+## Initial config file
+
 Lets take a look at an example config file and break down how it works.
 
 ```bash
@@ -61,3 +63,48 @@ These relationships will be added to models, controllers, resources, and factori
 ***
 ### `scaffolds`
 The scaffolds you want this process to create. Note that if you create a controller, you will also create a policy, requests, and resources.
+
+## Scaffolding the application
+
+```bash
+$ php artisan scaffold:application 
+```
+
+For now, this is the only file we have. I would recommend adding every model you know the application will have before running this command. Nevertheless, these are the files that are created based on the `Post.php` config above.
+
+## The model at `app\Posts.php`
+```php
+<?php
+
+namespace App;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Post extends Model
+{
+    protected $fillable = ['title', 'body', 'published_at', 'is_published'];
+
+    protected $casts = [
+        'title' => 'string',
+        'body' => 'string',
+        'published_at' => 'timestamp',
+        'is_published' => 'boolean',
+    ];
+
+    public function user()
+    {
+        return $this->belongsTo(User::class);
+    }
+
+    public function comments()
+    {
+        return $this->hasMany(Comment::class);
+    }
+
+    public function tags()
+    {
+        return $this->belongsToMany(Tag::class);
+    }
+}
+
+```
