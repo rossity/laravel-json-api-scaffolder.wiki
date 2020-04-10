@@ -1,4 +1,4 @@
-## Initial config file
+### Initial config file
 
 Lets take a look at an example config file and break down how it works.
 
@@ -64,7 +64,7 @@ These relationships will be added to models, controllers, resources, and factori
 ### `scaffolds`
 The scaffolds you want this process to create. Note that if you create a controller, you will also create a policy, requests, and resources.
 
-## Scaffolding the application
+### Scaffolding the application
 
 ```bash
 $ php artisan scaffold:application 
