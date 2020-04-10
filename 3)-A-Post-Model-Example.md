@@ -72,7 +72,7 @@ $ php artisan scaffold:application
 
 For now, this is the only file we have. I would recommend adding every model you know the application will have before running this command. Nevertheless, these are the files that are created based on the `Post.php` config above.
 
-## The model at `app\Post.php`
+### The model at `app\Post.php`
 ```php
 <?php
 
@@ -110,7 +110,7 @@ class Post extends Model
 ```
 
 ***
-## The migration at `database\migrations\<timestamp>_create_posts_table.php`
+### The migration at `database\migrations\<timestamp>_create_posts_table.php`
 ```php
 <?php
 
@@ -142,7 +142,7 @@ class CreatePostsTable extends Migration
 ```
 
 ***
-## The controller at `app\Http\Controllers\PostController.php`
+### The controller at `app\Http\Controllers\PostController.php`
 ```php
 <?php
 
@@ -211,7 +211,7 @@ class PostController extends Controller
 ```
 
 ***
-## A model resource at `app\Http\Resources\PostResource.php`
+### A model resource at `app\Http\Resources\PostResource.php`
 ```php
 <?php
 
@@ -244,7 +244,7 @@ class PostResource extends JsonResource
 ```
 
 ***
-## A model resource collection at `app\Http\Resources\PostCollection.php`
+### A model resource collection at `app\Http\Resources\PostCollection.php`
 ```php
 <?php
 
@@ -279,7 +279,7 @@ class PostCollection extends ResourceCollection
 ```
 
 ***
-## A store request at `app\Http\Requests\PostStoreRequest.php`
+### A store request at `app\Http\Requests\PostStoreRequest.php`
 ```php
 <?php
 
@@ -308,7 +308,7 @@ class PostStoreRequest extends FormRequest
 ```
 
 ***
-## An update request at `app\Http\Requests\PostUpdateRequest.php`
+### An update request at `app\Http\Requests\PostUpdateRequest.php`
 ```php
 <?php
 
@@ -331,7 +331,7 @@ class PostUpdateRequest extends FormRequest
 
 ```
 ***
-## A policy at `app\Policies\PostPolicy.php`
+### A policy at `app\Policies\PostPolicy.php`
 ```php
 <?php
 
@@ -386,7 +386,7 @@ class PostPolicy
 ```
 
 ***
-## A factory at `database\factories\PostFactory.php`
+### A factory at `database\factories\PostFactory.php`
 ```php
 <?php
 
